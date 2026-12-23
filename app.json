@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Museum",
+    "slug": "museum",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "museum",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "backgroundColor": "#16311F",
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.museum",
+      "infoPlist": {
+        "UIDesignRequiresCompatibility": true
+      }
+    },
+    "android": {
+      "package": "com.example.museum",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#16311F"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#8FB88A"
+        }
+      ]
+    ]
+  }
+}
